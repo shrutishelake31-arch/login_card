@@ -1,6 +1,6 @@
 # Login Card 🔐
 
-A simple and responsive Login Card created using HTML and CSS.
+A simple and responsive Login Card created using HTML and CSS.An creative step towards web development 
 
 ## 📌 Features
 
@@ -24,13 +24,13 @@ portfolio/
 └── README.md
 
 
-## 🚀 How to Run
+##  How to Run
 
 1. Download or clone the repository.
 2. Open `index.html` in your browser.
 3. Enter login details and view the design.
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 - HTML form creation
 - CSS styling
@@ -39,11 +39,11 @@ portfolio/
 - Button styling
 - Responsive design basics
 
-## 📸 Preview
+##  Preview
 
 A simple login card with username, password, and login button.
 
-## 👩‍💻 Author
+## Author
 
 **Shruti Shelake**
 - Computer Science Engineering Student
